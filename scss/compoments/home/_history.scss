@@ -1,0 +1,129 @@
+.timeline-section {
+  position: relative;
+  padding: 4rem 2rem;
+  background: url('/path/to/background.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+
+  h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 1;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+  }
+
+  .timeline-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+    scroll-behavior: smooth;
+
+    .timeline-item {
+      position: relative;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      border-radius: 10px;
+      flex: 0 0 240px;
+      min-height: 280px;
+      padding: 2rem 1rem 3rem 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+
+      // Triangle bottom effect
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 0;
+        border-left: 25px solid transparent;
+        border-right: 25px solid transparent;
+        border-top: 25px solid rgba(255, 255, 255, 0.1);
+        z-index: 0;
+      }
+
+      &.highlight {
+        background: rgba(255, 255, 255, 0.25);
+        border: 3px solid #e91e63;
+        z-index: 2;
+        transform: scale(1.05);
+
+        &::after {
+          border-top-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .year {
+          background: #e91e63;
+        }
+      }
+
+      .year {
+        width: 80px;
+        height: 80px;
+        background: #0077a6;
+        color: #fff;
+        font-weight: bold;
+        font-size: 1.2rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem auto;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .description {
+        font-size: 1rem;
+        line-height: 1.4;
+        text-align: center;
+        padding: 0 10px;
+        color: #fff;
+        font-weight: 500;
+      }
+    }
+  }
+
+  // Arrows (optional)
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: #d81b60;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+    z-index: 3;
+
+    &.left {
+      left: 20px;
+    }
+
+    &.right {
+      right: 20px;
+    }
+
+    &:hover {
+      background: #ad1457;
+    }
+  }
+}

@@ -1,0 +1,65 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  &__logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    img {
+      height: 40px;
+    }
+
+    .navbar__tagline {
+      font-size: 14px;
+      color: #16738e; // teal blue
+      margin-top: 4px;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    gap: 24px;
+
+    a {
+      text-decoration: none;
+      color: #1c1c1c;
+      font-weight: 500;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #16738e;
+      }
+
+      &.active {
+        color: #16738e;
+        font-weight: 600;
+      }
+    }
+  }
+
+  &__quote {
+    a {
+      display: inline-block;
+      padding: 10px 22px;
+      background: linear-gradient(to right, #b90059, #efd6d2);
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.3s ease;
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+
+  }
+}
+

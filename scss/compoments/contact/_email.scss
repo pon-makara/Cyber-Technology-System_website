@@ -1,0 +1,108 @@
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  font-family: $font-stack;
+  color: $text-color;
+  padding: 3rem;
+  background: $light-bg;
+
+  .contact-info {
+    flex: 1;
+    min-width: 300px;
+    padding: 2rem;
+    background: $gradient-bg;
+    border-radius: 1rem;
+    margin-right: 2rem;
+
+    h2 {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    p, address {
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .email, .phone {
+      color: $primary-color;
+      font-weight: 500;
+    }
+
+    .service-hours {
+      margin-top: 2rem;
+
+      h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        margin: 0.2rem 0;
+      }
+    }
+  }
+
+  .contact-form {
+    flex: 2;
+    min-width: 300px;
+    padding: 2rem;
+
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+
+      .form-group {
+        flex: 1 1 45%;
+        display: flex;
+        flex-direction: column;
+
+        label {
+          font-weight: 600;
+          margin-bottom: 0.3rem;
+        }
+
+        input, textarea {
+          padding: 0.8rem;
+          border: 1px solid $border-color;
+          border-radius: 6px;
+          font-size: 1rem;
+
+          &:focus {
+            outline: none;
+            border-color: $primary-color;
+          }
+        }
+
+        textarea {
+          resize: vertical;
+          min-height: 150px;
+          flex: 1 1 100%;
+        }
+      }
+
+      .full-width {
+        flex: 1 1 100%;
+      }
+
+      .submit-btn {
+        margin-top: 1.5rem;
+        padding: 0.8rem 2rem;
+        border: 2px solid $primary-color;
+        background-color: transparent;
+        color: $primary-color;
+        border-radius: 25px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s, color 0.3s;
+
+        &:hover {
+          background-color: $primary-color;
+          color: #fff;
+        }
+      }
+    }
+  }
+}

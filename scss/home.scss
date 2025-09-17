@@ -1,0 +1,16 @@
+@import "./compoments/home/footer";
+@import "./compoments/variable";
+@import "./compoments/mixins";
+@import "./compoments/home/navbar";
+@import "./compoments/home/footer";
+@import "./compoments/home/hero";
+@import "./compoments/home/overview";
+@import "./compoments/home/history";
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;      
+}
